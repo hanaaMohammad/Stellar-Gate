@@ -44,7 +44,7 @@
                 }
 
 
-agsync function isLoggedIn() {
+async function isLoggedIn() {
     try {
         var response = await fetch("../../backend/CheackSession.php", {
             cache: "no-store"});
