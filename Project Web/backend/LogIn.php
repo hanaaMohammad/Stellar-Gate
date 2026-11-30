@@ -9,7 +9,6 @@ if (isset($_POST["Log"])) {
     $stmt->execute();
     $user = $stmt->get_result()->fetch_assoc();
     if (!$user || !password_verify($password, $user["password"])) {
-        // Older registrations stored plain text; upgrade it after a valid login.
         if (!$user || password_get_info($user["password"])["algo"] !== null || !hash_equals($user["password"], $password)) {
             echo "<script>alert('Wrong username or password'); location.href='../frontEnd/Html/Home.html';</script>";
             exit;

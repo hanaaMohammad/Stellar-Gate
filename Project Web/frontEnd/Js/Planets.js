@@ -1,13 +1,13 @@
 async function startJourney() {
-    if (!await isLoggedIn()) {
-        await updateNavigation();
-        btnLogIn.click();
-        return;
-    }
-    document.getElementById("Welcome").style.display = "none";
-    document.getElementById("Planets").style.display = "flex";
-}
 
+    if (await isLoggedIn()) {
+        document.getElementById("Welcome").style.display = "none";
+        document.getElementById("Planets").style.display = "flex";
+    }
+    else {
+        btnLogIn.click();
+    }
+}
 var names = ["MERCURY", "VENUS", "EARTH", "MARS"];
 
 var images = ["mercury.png", "venus.png", "earth.png", "mars.png"];
