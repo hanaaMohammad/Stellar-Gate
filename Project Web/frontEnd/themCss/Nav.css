@@ -1,0 +1,97 @@
+.Model {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(5, 10, 31, 0.6);
+    backdrop-filter: blur(8px);
+    z-index: 100;
+
+}
+
+#ContentModel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    max-width: 380px;
+    width: 90%;
+    padding: 32px 28px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.07);
+    height: 60vh;
+    border: 1px solid rgba(160, 190, 255, 0.25);
+    border-radius: 20px;
+
+        transform: translate(-50%, -50%);
+        height:auto;
+        max-height: 90vh;
+
+
+}
+.Box-shadows{
+        box-shadow:
+        0 0 20px rgba(80, 140, 255, 0.45),
+        0 0 50px rgba(140, 90, 225, 0.30),
+        0 0 100px rgba(0, 210, 255, 0.18),
+      
+        0 0 25px rgba(255, 255, 255, 0.05);
+}
+.Button{
+    border: 1px;;
+    border-radius:20%;
+    background: none;
+    width:100px;
+    height:30px;
+
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px solid gray;
+    background: transparent;
+    color: white;
+}
+
+.NavBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #253044;
+}
+
+.Logo {
+    color: white;
+    text-decoration: none;
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+.NavLinks a,
+.NavLinks button {
+    color: white;
+    background: transparent;
+    border: none;
+    text-decoration: none;
+    margin-left: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#SignUpBtn {
+    border: 1px solid #91a8cc;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+.NavLinks button:hover,
+.NavLinks a:hover {
+    color: #91a8cc;
+}

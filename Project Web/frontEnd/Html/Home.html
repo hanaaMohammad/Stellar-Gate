@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../themCss/background.css">
+    <link rel="stylesheet" href="../themCss/Planets.css">
+    <link rel="stylesheet" href="../themCss/Nav.css">
+
+    <title>Home</title>
+</head>
+
+<body>
+    <header>
+        <nav class="NavBar">
+
+            <a class="Logo" href="Home.html">STELLAR GATE</a>
+
+            <div class="NavLinks">
+                <button id="AccountBtn" hidden>My Account</button>
+                <button id="LogInBtn" hidden>Log In</button>
+                <button id="SignUpBtn" hidden>Sign Up</button>
+                <button id="LogOutBtn" hidden onclick="location.href='../../backend/logOut.php'">
+    Log Out
+</button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <canvas id="stars" class="stars "></canvas>
+        <section name="Log In">
+            <div id="Model" class="Model">
+                <div class="ContentModel Box-shadows" id="ContentModel">
+
+
+                    <span id="closeModel" top="0" left="0 ">&times</span>
+                    <br><br>
+                    <form action="../../backend/LogIn.php" method="post" id="LogIn" autocomplete="on">
+                        <label for="NameLogIn" required>User Name</label> <br><br>
+                        <input type="text" name="Name" id="NameLogIn" placeholder="Enter Your Name" required> <br><br>
+
+                        <label for="PasswordLogIn">Password</label> <br><br>
+                        <input type="password" name="Password" id="PasswordLogIn" placeholder="Enter Your Password"
+                            required>
+                        <br><br>
+                        <input type="submit" name="Log" value="Log In" style=" margin:auto; display:block;"> <br><br>
+                    </form>
+
+                    <!-------------------->
+                    <form action="../../backend/SignUp.php" method="post" id="signUp" autocomplete="on">
+                        <label for="userNameSignUp">User Name</label> <br><br>
+
+                        <input type="text" name="userName" id="userNameSignUp" placeholder="Enter Your User Name"
+                            required><br><br>
+                        <label for="EmailSignUp">Email</label><br><br>
+
+                        <input type="email" name="Email" id="EmailSignUp" placeholder="Enter Your Email"
+                            autocomplete="off" required> <br><br>
+
+                        <br>
+                        <br>
+
+                        <input type="radio" name="gender" id="male" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" name="gender" id="female" value="female">
+                        <label for="female">Female</label> <br><br>
+                        <label for="PasswordLogIn">Password</label> <br><br>
+
+                        <input type="password" name="Password" id="PasswordSignUp" placeholder="Enter Your Password"
+                            aria-required="true" required> <br><br>
+                        <label for="PasswordConform">Conform your Password</label> <br><br>
+
+                        <input type="password" name="PasswordConfirm" id="PasswordConform"
+                            placeholder="Conform Your Password" required> <br><br>
+
+                        <input type="submit" name="Sig" value="Sign Up" style="margin:auto; display:block;"> <br><br>
+                    </form>
+                    <div id="AccountInfo" style="display:none">
+                        <h2>My Account</h2>
+                        <p id="AccountName"></p>
+                        <p id="AccountEmail"></p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <section class="Space" id="Welcome">
+
+            <div class="SpaceText">
+
+                <h4>THE SOLAR SYSTEM</h4>
+
+                <h1>EXPLORE<br>THE UNIVERSE</h1>
+
+                <button class="ExploreBtn" onclick="startJourney()">
+                    Begin your journey ↓
+                </button>
+
+            </div>
+
+            <img src="../../image/earth.png" class="BigPlanet">
+
+        </section>
+        <section id="Planets" class="Planet" style="display: none" ;>
+
+            <div class="PlanetInfo">
+
+                <h4 id="PlanetNumber">01 — SOLAR SYSTEM</h4>
+
+                <h1 id="PlanetName">MERCURY</h1>
+
+                <p id="PlanetDescription">
+                    The closest planet to the Sun.
+                </p>
+                <div class="PlanetButtons">
+                    <button onclick="changePlanet(0)">Mercury</button>
+                    <button onclick="changePlanet(1)">Venus</button>
+                    <button onclick="changePlanet(2)">Earth</button>
+                    <button onclick="changePlanet(3)">Mars</button>
+                </div>
+
+            </div>
+
+
+            <img src="../../image/mercury.png" class="PlanetImage" id="PlanetImg">
+
+        </section>
+    </main>
+    <script src="../Js/Models.js?v=3"></script>
+    <script src="../Js/Stars.js"></script>
+    <script src="../Js/Planets.js?v=3"></script>
+</body>
+
+</html>
